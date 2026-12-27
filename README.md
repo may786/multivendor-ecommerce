@@ -14,3 +14,15 @@ Open http://localhost:3000. A local database is created on first API request. GE
 Architecture: React client in app/page.js, API routes in app/api, validation and catalog in lib/catalog.js, transactions in lib/db.js. The server ignores caller-provided prices, aggregates repeated product IDs, checks inventory, and rolls back an invalid order.
 
 Future work: identity, vendor portal, order fulfillment, payment integration, tax, idempotency keys and rate limiting. AI-assisted portfolio starter.
+
+## Continuous integration
+
+[![CI](https://github.com/may786/multivendor-ecommerce/actions/workflows/ci.yml/badge.svg)](https://github.com/may786/multivendor-ecommerce/actions/workflows/ci.yml)
+
+The GitHub Actions workflow is configured for pushes, pull requests and manual runs. To reproduce the automated verification locally after satisfying the setup prerequisites:
+
+```sh
+npm install && npm test && npm run build
+```
+
+A configured workflow is not evidence that a run succeeded; check the Actions tab for the latest result. This repository is a portfolio demonstration, not a production deployment.
